@@ -1,0 +1,13 @@
+{
+  "name": "forged-wheels-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web de llantas forjadas con CMS",
+  "scripts": {
+    "build": "npx cecil build",
+    "start": "npx cecil serve"
+  },
+  "devDependencies": {
+    "cecil-cli": "^0.15.2"
+  }
+}
