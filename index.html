@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title data-bind="business_name">Forged — Llantas Personalizadas</title>
+  <meta name="description" content="Llantas forjadas y personalizadas: Monobloque, 2 piezas, 3 piezas. Personalización total y presupuestos a medida." />
+  <meta property="og:title" content="Forged — Llantas Personalizadas">
+  <meta property="og:description" content="Monobloque, 2 piezas, 3 piezas. Personalización total.">
+  <meta property="og:image" content="images/og.jpg">
+  <link rel="icon" href="images/favicon.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .hero-bg{background: linear-gradient(180deg,#0f172a 0%, #0b1220 60%);}
+    .glass {backdrop-filter: blur(6px); background: rgba(255,255,255,0.06);}
+    .link-underline:hover{text-decoration:underline;}
+  </style>
+</head>
+<body class="antialiased text-slate-100 bg-slate-900 selection:bg-amber-400 selection:text-slate-900">
+
+  <!-- NAV -->
+  <header class="fixed w-full z-40 bg-gradient-to-b from-slate-900/70 to-transparent">
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="text-xl font-black tracking-tight" id="brandName">Forged<span class="text-amber-400">.</span></a>
+      <div class="hidden md:flex gap-6 items-center text-sm">
+        <a href="#monoblock" class="link-underline">Monobloque</a>
+        <a href="#two-piece" class="link-underline">2 Piezas</a>
+        <a href="#three-piece" class="link-underline">3 Piezas</a>
+        <a href="#custom" class="link-underline">Personalización</a>
+        <a href="#ride" class="font-semibold link-underline">Conduce con nosotros</a>
+      </div>
+      <div class="md:hidden">
+        <button id="menuBtn" class="p-2 glass rounded">Menú</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="relative pt-24 md:pt-32">
+    <img id="heroImage" class="absolute inset-0 w-full h-full object-cover -z-10 opacity-80" src="https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?q=80&w=1600&auto=format&fit=crop" alt="Coche con llantas forjadas">
+    <div class="max-w-6xl mx-auto px-6 py-24 md:py-40">
+      <h1 id="heroTitle" class="text-5xl md:text-7xl font-extrabold max-w-2xl">Personaliza<br>tu coche.</h1>
+      <p id="heroSubtitle" class="mt-6 text-slate-200/90 max-w-xl">Monobloque, 2 y 3 piezas. Acabados premium, medidas a medida y grabados. Fabricación y entrega con garantía.</p>
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a href="#quote" class="px-6 py-3 bg-amber-500 rounded text-slate-900 font-semibold">Pedir presupuesto</a>
+        <a id="whatsLink" href="https://wa.me/34600000000" target="_blank" class="px-6 py-3 border border-slate-200/30 rounded">WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT SECTIONS -->
+  <main class="max-w-6xl mx-auto px-6">
+    <!-- Monobloque -->
+    <section id="monoblock" class="py-16 border-b border-slate-800">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <img id="monoImg" src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=1600&auto=format&fit=crop" class="w-full h-80 object-cover rounded-lg shadow" alt="Monobloque">
+        <div>
+          <h2 class="text-3xl font-bold">Monobloque</h2>
+          <p id="monoDesc" class="mt-3 text-slate-300">Fresadas de una sola pieza para máxima rigidez y peso optimizado.</p>
+          <ul id="monoFeatures" class="mt-4 text-sm text-slate-300 space-y-2 list-disc list-inside">
+            <li>Acabados a medida</li>
+            <li>Grabado opcional</li>
+            <li>Válvula oculta</li>
+          </ul>
+          <div class="mt-4 text-amber-400 font-bold" id="monoPrice">Desde 2.500 €</div>
+          <div class="mt-6 flex gap-3">
+            <a href="#quote" class="px-4 py-2 bg-amber-500 rounded text-slate-900">Solicitar presupuesto</a>
+            <a id="monoPay" href="#" class="px-4 py-2 border rounded opacity-50 pointer-events-none" title="Añade tu enlace de pago en el panel /admin">Pagar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 Piezas -->
+    <section id="two-piece" class="py-16 border-b border-slate-800">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h2 class="text-3xl font-bold">2 Piezas</h2>
+          <p id="twoDesc" class="mt-3 text-slate-300">Centro y aro separados: estética diferenciada y configuraciones versátiles.</p>
+          <ul id="twoFeatures" class="mt-4 text-sm text-slate-300 space-y-2 list-disc list-inside">
+            <li>Labio pulido opcional</li>
+            <li>Múltiples patrones de tornillería</li>
+            <li>Colores personalizados</li>
+          </ul>
+          <div class="mt-4 text-amber-400 font-bold" id="twoPrice">Desde 3.500 €</div>
+          <div class="mt-6 flex gap-3">
+            <a href="#quote" class="px-4 py-2 bg-amber-500 rounded text-slate-900">Solicitar presupuesto</a>
+            <a id="twoPay" href="#" class="px-4 py-2 border rounded opacity-50 pointer-events-none" title="Añade tu enlace de pago en el panel /admin">Pagar</a>
+          </div>
+        </div>
+        <img id="twoImg" src="https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?q=80&w=1600&auto=format&fit=crop" class="w-full h-80 object-cover rounded-lg shadow" alt="2 piezas">
+      </div>
+    </section>
+
+    <!-- 3 Piezas -->
+    <section id="three-piece" class="py-16 border-b border-slate-800">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <img id="threeImg" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1600&auto=format&fit=crop" class="w-full h-80 object-cover rounded-lg shadow" alt="3 piezas">
+        <div>
+          <h2 class="text-3xl font-bold">3 Piezas</h2>
+          <p id="threeDesc" class="mt-3 text-slate-300">Doble aro + centro: libertad máxima de offsets, anchos y acabados; totalmente reparables.</p>
+          <ul id="threeFeatures" class="mt-4 text-sm text-slate-300 space-y-2 list-disc list-inside">
+            <li>Reparables y reconfigurables</li>
+            <li>Anchos extremos disponibles</li>
+            <li>Combina colores y tornillería</li>
+          </ul>
+          <div class="mt-4 text-amber-400 font-bold" id="threePrice">Desde 4.500 €</div>
+          <div class="mt-6 flex gap-3">
+            <a href="#quote" class="px-4 py-2 bg-amber-500 rounded text-slate-900">Solicitar presupuesto</a>
+            <a id="threePay" href="#" class="px-4 py-2 border rounded opacity-50 pointer-events-none" title="Añade tu enlace de pago en el panel /admin">Pagar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personalización -->
+    <section id="custom" class="py-16 border-b border-slate-800">
+      <div class="md:flex md:items-end md:justify-between">
+        <h2 class="text-3xl font-bold">Personalización</h2>
+        <p class="text-slate-300 mt-3 md:mt-0 md:max-w-xl">Elige medidas, ET, PCD, color, acabado del aro, tornillería, tapacubos, grabados y más. Crea un set único para tu coche.</p>
+      </div>
+      <div id="customGrid" class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 mt-8"></div>
+    </section>
+
+    <!-- Galería -->
+    <section id="gallery" class="py-16">
+      <h2 class="text-3xl font-bold mb-8">Galería</h2>
+      <div id="gallery-grid" class="grid grid-cols-2 md:grid-cols-4 gap-4"></div>
+    </section>
+  </main>
+
+  <!-- Conduce con nosotros -->
+  <section id="ride" class="bg-slate-950 py-16">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-3xl font-bold">Conduce con nosotros</h2>
+        <p class="mt-3 text-slate-300">¿Eres creador, taller o propietario y quieres aparecer en nuestra galería? Envíanos fotos y detalles y te contactamos.</p>
+        <ul class="mt-4 text-sm text-slate-300 space-y-2 list-disc list-inside">
+          <li>Colaboraciones con talleres y fotógrafos</li>
+          <li>Kits demo y eventos</li>
+          <li>Promociones para flotas</li>
+        </ul>
+      </div>
+      <form name="ride" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="grid grid-cols-1 gap-4 bg-slate-900 p-6 rounded-lg border border-slate-800">
+        <input type="hidden" name="form-name" value="ride">
+        <p class="hidden"><label>No rellenar: <input name="bot-field"></label></p>
+        <input name="nombre" placeholder="Nombre" class="w-full p-3 rounded bg-slate-800 border border-slate-700" required />
+        <input name="email" type="email" placeholder="Email" class="w-full p-3 rounded bg-slate-800 border border-slate-700" required />
+        <input name="instagram" placeholder="@instagram (opcional)" class="w-full p-3 rounded bg-slate-800 border border-slate-700" />
+        <textarea name="mensaje" rows="4" placeholder="Cuéntanos tu coche, modelo de llanta y enlaces a fotos" class="w-full p-3 rounded bg-slate-800 border border-slate-700"></textarea>
+        <button class="px-6 py-3 bg-amber-500 rounded text-slate-900">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- CONTACTO / PRESUPUESTO -->
+  <section id="quote" class="max-w-4xl mx-auto px-6 py-12">
+    <h2 class="text-2xl font-bold mb-4">Pide tu presupuesto</h2>
+    <p class="text-slate-300 mb-6">Rellena los datos y te respondemos con una propuesta a medida.</p>
+
+    <form name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="grid grid-cols-1 gap-4">
+      <input type="hidden" name="form-name" value="quote">
+      <p class="hidden">
+        <label>No rellenar: <input name="bot-field"></label>
+      </p>
+      <div>
+        <label class="text-sm text-slate-300">Nombre</label>
+        <input name="name" required class="w-full mt-1 p-3 rounded bg-slate-800 border border-slate-700" />
+      </div>
+      <div>
+        <label class="text-sm text-slate-300">Email</label>
+        <input name="email" type="email" required class="w-full mt-1 p-3 rounded bg-slate-800 border border-slate-700" />
+      </div>
+      <div>
+        <label class="text-sm text-slate-300">Modelo / Coche</label>
+        <input name="car" class="w-full mt-1 p-3 rounded bg-slate-800 border border-slate-700" />
+      </div>
+      <div>
+        <label class="text-sm text-slate-300">Mensaje / Requerimientos</label>
+        <textarea name="message" rows="4" class="w-full mt-1 p-3 rounded bg-slate-800 border border-slate-700"></textarea>
+      </div>
+
+      <div class="flex flex-wrap gap-3">
+        <button type="submit" class="px-6 py-3 bg-amber-500 rounded text-slate-900">Enviar solicitud</button>
+        <a href="#" class="px-6 py-3 border rounded">Descargar ficha técnica</a>
+      </div>
+    </form>
+
+    <div class="mt-6 text-sm text-slate-400">O contacta por WhatsApp: <a id="whatsText" href="https://wa.me/34600000000" class="text-amber-400">+34 600 000 000</a></div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="mt-6 py-8 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row md:justify-between md:items-center gap-2 text-sm text-slate-400">
+      <div id="copyright">© 2025 Forged — Llantas Personalizadas</div>
+      <div id="contactLine">info@tudominio.com · +34 600 000 000</div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox" class="fixed inset-0 hidden items-center justify-center bg-black/70 z-50">
+    <div class="max-w-4xl mx-auto p-4">
+      <img id="lightboxImg" src="" alt="preview" class="w-full h-auto rounded" />
+      <button onclick="closeLightbox()" class="mt-4 px-4 py-2 bg-amber-500 rounded">Cerrar</button>
+    </div>
+  </div>
+
+  <!-- FLOATING WHATSAPP -->
+  <a id="whatsFloat" href="https://wa.me/34600000000" target="_blank" class="fixed right-6 bottom-6 bg-emerald-500 p-4 rounded-full shadow-lg z-40">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+    </svg>
+  </a>
+
+  <script>
+    // Mobile menu (placeholder)
+    document.getElementById('menuBtn')?.addEventListener('click', ()=> alert('Menú móvil — en construcción'));
+
+    // Lightbox
+    function openLightbox(btn){
+      const img = btn.querySelector('img');
+      document.getElementById('lightboxImg').src = img.src;
+      document.getElementById('lightbox').classList.remove('hidden');
+      document.getElementById('lightbox').classList.add('flex');
+    }
+    function closeLightbox(){
+      document.getElementById('lightbox').classList.add('hidden');
+      document.getElementById('lightbox').classList.remove('flex');
+    }
+
+    // Render customization cards
+    function renderCustom(items){
+      const grid = document.getElementById('customGrid');
+      grid.innerHTML = '';
+      (items || []).forEach(it => {
+        grid.insertAdjacentHTML('beforeend', `
+          <article class="bg-slate-800 p-6 rounded-lg glass">
+            <h3 class="text-lg font-semibold">${it.title}</h3>
+            <p class="mt-2 text-slate-300">${it.description || ''}</p>
+          </article>
+        `);
+      });
+    }
+
+    // Render gallery
+    function renderGallery(items){
+      const grid = document.getElementById('gallery-grid');
+      grid.innerHTML = '';
+      (items || []).forEach(it => {
+        grid.insertAdjacentHTML('beforeend', `
+          <button class="group overflow-hidden rounded" onclick="openLightbox(this)">
+            <img src="${it.image}" alt="${it.alt || ''}" class="w-full h-40 object-cover group-hover:scale-105 transition"/>
+          </button>
+        `);
+      });
+    }
+
+    // Load content JSON
+    fetch('/data/site.json')
+      .then(r => r.json())
+      .then(d => {
+        // Business
+        document.title = d.business_name ? d.business_name + ' — Llantas Personalizadas' : document.title;
+        document.getElementById('brandName').innerHTML = (d.business_name || 'Forged') + '<span class="text-amber-400">.</span>';
+        document.getElementById('contactLine').textContent = `${d.email || ''} · ${d.phone || ''}`;
+        document.getElementById('copyright').textContent = `© ${new Date().getFullYear()} ${d.business_name || 'Forged'} — Llantas Personalizadas`;
+
+        // Hero
+        if(d.hero_image) document.getElementById('heroImage').src = d.hero_image;
+        if(d.hero_title) document.getElementById('heroTitle').innerHTML = d.hero_title;
+        if(d.hero_subtitle) document.getElementById('heroSubtitle').textContent = d.hero_subtitle;
+
+        // WhatsApp
+        if (d.whatsapp){
+          const wa = 'https://wa.me/' + d.whatsapp.replace(/\D/g, '');
+          ['whatsLink','whatsText','whatsFloat'].forEach(id => {
+            const el = document.getElementById(id);
+            if (el){ el.href = wa; if (id==='whatsText') el.textContent = '+' + d.whatsapp; }
+          });
+        }
+
+        // Sections: Monoblock / Two / Three
+        const s = d.sections || {};
+        if(s.monoblock){
+          document.getElementById('monoDesc').textContent = s.monoblock.description || '';
+          document.getElementById('monoPrice').textContent = s.monoblock.price_label || '';
+          if(s.monoblock.image) document.getElementById('monoImg').src = s.monoblock.image;
+          const ul = document.getElementById('monoFeatures'); ul.innerHTML=''; (s.monoblock.features||[]).forEach(f=>ul.insertAdjacentHTML('beforeend', `<li>${f}</li>`));
+          if(s.monoblock.pay_link){ const a = document.getElementById('monoPay'); a.href=s.monoblock.pay_link; a.classList.remove('opacity-50','pointer-events-none'); }
+        }
+        if(s.two_piece){
+          document.getElementById('twoDesc').textContent = s.two_piece.description || '';
+          document.getElementById('twoPrice').textContent = s.two_piece.price_label || '';
+          if(s.two_piece.image) document.getElementById('twoImg').src = s.two_piece.image;
+          const ul = document.getElementById('twoFeatures'); ul.innerHTML=''; (s.two_piece.features||[]).forEach(f=>ul.insertAdjacentHTML('beforeend', `<li>${f}</li>`));
+          if(s.two_piece.pay_link){ const a = document.getElementById('twoPay'); a.href=s.two_piece.pay_link; a.classList.remove('opacity-50','pointer-events-none'); }
+        }
+        if(s.three_piece){
+          document.getElementById('threeDesc').textContent = s.three_piece.description || '';
+          document.getElementById('threePrice').textContent = s.three_piece.price_label || '';
+          if(s.three_piece.image) document.getElementById('threeImg').src = s.three_piece.image;
+          const ul = document.getElementById('threeFeatures'); ul.innerHTML=''; (s.three_piece.features||[]).forEach(f=>ul.insertAdjacentHTML('beforeend', `<li>${f}</li>`));
+          if(s.three_piece.pay_link){ const a = document.getElementById('threePay'); a.href=s.three_piece.pay_link; a.classList.remove('opacity-50','pointer-events-none'); }
+        }
+
+        // Customization & gallery
+        renderCustom((d.customization && d.customization.cards) || []);
+        renderGallery(d.gallery || []);
+      })
+      .catch(err => console.error("No se pudo cargar /data/site.json", err));
+  </script>
+</body>
+</html>
